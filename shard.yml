@@ -1,0 +1,10 @@
+name: ara3531
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Golden Hour & Sunlight Light Calculator — works the light for golden-hour frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3531, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3531:
+    main: src/main.cr
