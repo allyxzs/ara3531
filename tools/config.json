@@ -1,0 +1,33 @@
+{
+ "n": 3531,
+ "name": "Golden Hour & Sunlight Light Calculator",
+ "function": "works the light for golden-hour frames: exposure value, ISO stops and equivalent aperture/shutter pairs",
+ "palette": "#f97316",
+ "layout": "grid",
+ "port": 35310,
+ "defaults": [
+  5.6,
+  500.0,
+  100.0,
+  0.0
+ ],
+ "result": [
+  13.94,
+  0.0,
+  245.0,
+  7.92
+ ],
+ "inputs": [
+  "Aperture (f-number)",
+  "Shutter (1/x s, enter x)",
+  "ISO",
+  "ND filter (stops)"
+ ],
+ "outputs": [
+  "Exposure value EV (ISO 100)",
+  "ISO stops above 100",
+  "Equivalent shutter at f/8 (1/x)",
+  "Equivalent aperture at 1/250 (f)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"#f97316\"/><path d=\"M60 10 V26 M60 94 V110 M10 60 H26 M94 60 H110 M24 24 L36 36 M84 84 L96 96 M96 24 L84 36 M36 84 L24 96\" stroke=\"#f97316\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
